@@ -1,0 +1,73 @@
+.stats-grid:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.stats-grid:nth-child(3) {
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+
+    div,
+    span {
+        color: white;
+    }
+}
+
+.stats-grid:first-child::before {
+    content: "🔥";
+    display: block;
+    transform: scale(1.5);
+
+}
+
+.workout-plan:nth-child(3) {
+    border-left: solid 5px rgb(255, 141, 11);
+    background-color: rgb(253, 239, 150);
+}
+
+div[style*="margin"]> :first-child {
+    border-left: solid 5px rgb(66, 213, 3);
+    background-color: rgb(66, 213, 3, 0.2);
+}
+
+div[style*="margin"]> :last-child {
+    border-left: solid 5px rgb(66, 213, 3);
+    background-color: rgb(66, 213, 3, 0.2);
+}
+
+div[style*="margin"]> :nth-child(2n)::before {
+    content: "⚡";
+
+}
+
+input:focus,
+select:focus {
+    border: 1px solid blue;
+    box-shadow: 0 5px 10px rgba(10, 2, 126, 0.5);
+    outline: none;
+}
+
+.save-btn:hover {
+    transform: translateY(-2px);
+    background-color: rgb(170, 28, 195);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.progress-fill::after {
+    content: "65%";
+    font-size: 8px;
+    color: white;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 5px;
+}
+
+.nav-item:first-child {
+    background: #18232d;
+    color: rgb(44, 188, 255);
+}
+
+.nav-item:hover {
+    background: #18232d;
+    color: rgb(44, 188, 255);
+}
